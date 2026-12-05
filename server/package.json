@@ -1,0 +1,9 @@
+{
+  "name": "video-comprehension-server",
+  "private": true,
+  "type": "module",
+  "description": "看视频插件的本地 MCP 服务（零 npm 依赖，只需要 Node 22+、ffmpeg、yt-dlp）",
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "video-comprehension",
+  "version": "1.0.0",
+  "description": "让 WorkBuddy 真正“看”视频：任何公开视频网页或本地视频 → 带编号的分镜图 + 时间索引 + 台词对齐，支持高清细看与台词定位。",
+  "license": "MIT",
+  "keywords": ["video", "storyboard", "看视频", "视频理解", "transcript", "视频总结"],
+  "extensions": {
+    "ai.workbuddy": {
+      "schemaVersion": "1.0.0",
+      "display": {
+        "displayName": {
+          "zh": "看视频",
+          "en": "Video Comprehension"
+        },
+        "description": {
+          "zh": "贴一个视频链接（或本地视频），WorkBuddy 自己“看”：分镜图 + 时间索引 + 台词对齐，可高清细看、按台词定位。支持 B站等 1700+ 站点、内嵌视频的任意网页和本地文件。",
+          "en": "Paste a video link (or a local file) and WorkBuddy actually watches it: numbered storyboard sheets + timestamped index + aligned transcript, with HD zoom-in and transcript lookup. Supports 1700+ sites, any page with an embedded video, and local files."
+        }
+      },
+      "connectors": [
+        {
+          "id": "video-comprehension.video",
+          "name": "video",
+          "displayName": {
+            "zh": "看视频",
+            "en": "Video"
+          },
+          "description": {
+            "zh": "本地视频理解服务：下载、分镜、台词对齐、高清细看。全部在本机运行，无需授权。",
+            "en": "Local video comprehension service: download, storyboard, transcript alignment and HD zoom. Runs on this machine; no authorization needed."
+          }
+        }
+      ]
+    }
+  }
+}
